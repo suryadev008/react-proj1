@@ -1,0 +1,46 @@
+.cardElm {
+    width: 15%;
+    display: inline-block;
+   
+    box-shadow: 0px 1px 4px -1px #000;
+    text-align: center;
+    padding: 1% 1%;
+}
+
+.cardElm:hover {
+    background: rgba(214, 194, 170, 0.87);
+}
+
+.empImg {
+    width: auto;
+    height: 200px;
+}
+.bodyElm{
+height:'100px';
+}
+
+/* Background Color Classes */
+.bg-red {
+  background-color: red;
+}
+
+.bg-yellow {
+  background-color: yellow;
+}
+
+.bg-blue {
+  background-color: blue;
+}
+
+.bg-white {
+  background-color: white;
+}
+
+/* Text Color Classes */
+.text-white {
+  color: white;
+}
+
+.text-black {
+  color: black;
+}
